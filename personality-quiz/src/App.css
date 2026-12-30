@@ -1,0 +1,133 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #252321;
+}
+
+.app {
+  min-height: 100vh;
+  background-color: #252321;
+  font-family: 'Quicksand', sans-serif;
+  color: #F0E7D8;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.app h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #E8D8BC;
+}
+
+.app > p {
+  font-size: 17px;
+  margin: 15px 0;
+}
+
+.quiz-card {
+  background-color: #39332D;
+  max-width: 520px;
+  margin: 45px auto;
+  padding: 55px 30px;
+  border-radius: 25px;
+  border: 1px solid #806B4F;
+  box-shadow: 0 8px 25px #00000050;
+}
+
+.quiz-card h2 {
+  margin-bottom: 15px;
+  color: #D7BD91;
+}
+
+.quiz-card p {
+  margin-bottom: 25px;
+  color: #F0E7D8;
+}
+
+button {
+  background-color: #A58A65;
+  color: #252321;
+  border: 1px solid #C2A77C;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Quicksand', sans-serif;
+}
+
+button:hover {
+  background-color: #C2A77C;
+}.progress-container {
+  width: 100%;
+  height: 10px;
+  background-color: #252321;
+  border-radius: 20px;
+  margin: 20px 0 30px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background-color: #C2A77C;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.selected-option {
+  background-color: #E8D8BC;
+  color: #252321;
+  border: 2px solid #C2A77C;
+}
+
+.quiz-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.quiz-navigation button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+@media (max-width: 600px) {
+  .app {
+    padding: 35px 15px;
+  }
+
+  .app h1 {
+    font-size: 30px;
+  }
+
+  .quiz-card {
+    width: 100%;
+    padding: 30px 18px;
+    margin: 25px auto;
+  }
+
+  .quiz-card h2 {
+    font-size: 21px;
+  }
+
+  .quiz-card p {
+    font-size: 15px;
+  }
+
+  .quiz-card button {
+    max-width: 100%;
+    font-size: 14px;
+    padding: 12px 20px;
+  }
+
+  .quiz-navigation {
+    gap: 10px;
+  }
+}
